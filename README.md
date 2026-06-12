@@ -1,16 +1,86 @@
-## Hi there 👋
+# Hi 👋 I'm Ali TAHIR
 
-<!--
-**mali-tahir/mali-tahir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring DevOps Engineer
 
-Here are some ideas to get you started:
+🎓 BSCS Student (6th Semester)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 3-Month Node.js Internship Experience
+
+🐧 Learning Linux & DevOps
+
+🐳 Docker Enthusiast
+
+⚙️ Building CI/CD Pipelines
+
+☁️ Future Cloud Engineer
+
+---
+
+## 🛠 Skills
+
+* Python
+* Flask
+* Basic JavaScript
+* Node.js
+* Git
+* GitHub
+* Docker
+* Linux
+* GitHub Actions
+* MySQL
+* MongoDB
+
+---
+
+## 🚀 Current DevOps Journey
+
+✅ Git & GitHub
+
+✅ Linux
+
+✅ Flask
+
+✅ Docker
+
+✅ GitHub Actions
+
+🔄 Jenkins
+
+🔄 Kubernetes
+
+🔄 Terraform
+
+✅ AWS
+
+---
+
+## 📂 Featured Project
+
+### Flask DevOps Project
+
+* Flask Application
+* Docker Containerization
+* Gunicorn
+* GitHub Actions CI/CD
+* Automated Testing
+
+---
+
+## 🎯 Career Goal
+
+To become a professional DevOps Engineer specializing in automation, cloud infrastructure, CI/CD pipelines, and containerized deployments.
+
+---
+
+## 📫 Connect With Me
+
+GitHub: https://github.com/mali-tahir
+
+LinkedIn: linkedin.com/in/ali-tahir-a5a29b33b
+
+Email: tali00572@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
+
